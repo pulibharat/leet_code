@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/pulibharat/leet_code/tree/master/0042-trapping-rain-water) |
+| [0189-rotate-array](https://github.com/pulibharat/leet_code/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/pulibharat/leet_code/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/pulibharat/leet_code/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/pulibharat/leet_code/tree/master/0050-powx-n) |
+| [0189-rotate-array](https://github.com/pulibharat/leet_code/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/pulibharat/leet_code/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/pulibharat/leet_code/tree/master/0231-power-of-two) |
 | [1025-divisor-game](https://github.com/pulibharat/leet_code/tree/master/1025-divisor-game) |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/pulibharat/leet_code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/pulibharat/leet_code/tree/master/0085-maximal-rectangle) |
 | [0136-single-number](https://github.com/pulibharat/leet_code/tree/master/0136-single-number) |
+| [0189-rotate-array](https://github.com/pulibharat/leet_code/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/pulibharat/leet_code/tree/master/0204-count-primes) |
 | [0239-sliding-window-maximum](https://github.com/pulibharat/leet_code/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/pulibharat/leet_code/tree/master/0260-single-number-iii) |
