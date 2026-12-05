@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/pulibharat/leet_code/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/pulibharat/leet_code/tree/master/0191-number-of-1-bits) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/pulibharat/leet_code/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0912-sort-an-array](https://github.com/pulibharat/leet_code/tree/master/0912-sort-an-array) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/pulibharat/leet_code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/pulibharat/leet_code/tree/master/0085-maximal-rectangle) |
 | [0136-single-number](https://github.com/pulibharat/leet_code/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/pulibharat/leet_code/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/pulibharat/leet_code/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/pulibharat/leet_code/tree/master/0204-count-primes) |
 | [0239-sliding-window-maximum](https://github.com/pulibharat/leet_code/tree/master/0239-sliding-window-maximum) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pulibharat/leet_code/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0169-majority-element](https://github.com/pulibharat/leet_code/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/pulibharat/leet_code/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/pulibharat/leet_code/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/pulibharat/leet_code/tree/master/0424-longest-repeating-character-replacement) |
@@ -234,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/pulibharat/leet_code/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/pulibharat/leet_code/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/pulibharat/leet_code/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/pulibharat/leet_code/tree/master/0349-intersection-of-two-arrays) |
 | [0912-sort-an-array](https://github.com/pulibharat/leet_code/tree/master/0912-sort-an-array) |
@@ -248,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/pulibharat/leet_code/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/pulibharat/leet_code/tree/master/0912-sort-an-array) |
 ## Quicksort
 |  |
@@ -257,4 +262,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/pulibharat/leet_code/tree/master/0075-sort-colors) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/pulibharat/leet_code/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
