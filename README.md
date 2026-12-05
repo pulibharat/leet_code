@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/pulibharat/leet_code/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/pulibharat/leet_code/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/pulibharat/leet_code/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/pulibharat/leet_code/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/pulibharat/leet_code/tree/master/0344-reverse-string) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/pulibharat/leet_code/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/pulibharat/leet_code/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/pulibharat/leet_code/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/pulibharat/leet_code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/pulibharat/leet_code/tree/master/0085-maximal-rectangle) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/pulibharat/leet_code/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/pulibharat/leet_code/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/pulibharat/leet_code/tree/master/0349-intersection-of-two-arrays) |
 | [0912-sort-an-array](https://github.com/pulibharat/leet_code/tree/master/0912-sort-an-array) |
@@ -246,4 +249,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/pulibharat/leet_code/tree/master/0912-sort-an-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/pulibharat/leet_code/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/pulibharat/leet_code/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
