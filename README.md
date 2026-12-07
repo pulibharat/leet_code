@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/pulibharat/leet_code/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/pulibharat/leet_code/tree/master/0042-trapping-rain-water) |
+| [0073-set-matrix-zeroes](https://github.com/pulibharat/leet_code/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/pulibharat/leet_code/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/pulibharat/leet_code/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/pulibharat/leet_code/tree/master/0084-largest-rectangle-in-histogram) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pulibharat/leet_code/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0073-set-matrix-zeroes](https://github.com/pulibharat/leet_code/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/pulibharat/leet_code/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/pulibharat/leet_code/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/pulibharat/leet_code/tree/master/0268-missing-number) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/pulibharat/leet_code/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/pulibharat/leet_code/tree/master/0085-maximal-rectangle) |
 ## Sliding Window
 |  |
