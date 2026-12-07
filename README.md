@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/pulibharat/leet_code/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/pulibharat/leet_code/tree/master/0042-trapping-rain-water) |
+| [0054-spiral-matrix](https://github.com/pulibharat/leet_code/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/pulibharat/leet_code/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/pulibharat/leet_code/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/pulibharat/leet_code/tree/master/0078-subsets) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/pulibharat/leet_code/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/pulibharat/leet_code/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pulibharat/leet_code/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Greedy
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/pulibharat/leet_code/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/pulibharat/leet_code/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/pulibharat/leet_code/tree/master/0085-maximal-rectangle) |
 ## Sliding Window
