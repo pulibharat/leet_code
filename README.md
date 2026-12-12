@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/pulibharat/leet_code/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/pulibharat/leet_code/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/pulibharat/leet_code/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/pulibharat/leet_code/tree/master/0645-set-mismatch) |
 | [1486-xor-operation-in-an-array](https://github.com/pulibharat/leet_code/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/pulibharat/leet_code/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Recursion
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/pulibharat/leet_code/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/pulibharat/leet_code/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/pulibharat/leet_code/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/pulibharat/leet_code/tree/master/0645-set-mismatch) |
 | [0735-asteroid-collision](https://github.com/pulibharat/leet_code/tree/master/0735-asteroid-collision) |
 | [0904-fruit-into-baskets](https://github.com/pulibharat/leet_code/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/pulibharat/leet_code/tree/master/0907-sum-of-subarray-minimums) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/pulibharat/leet_code/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/pulibharat/leet_code/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/pulibharat/leet_code/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/pulibharat/leet_code/tree/master/0645-set-mismatch) |
 | [0904-fruit-into-baskets](https://github.com/pulibharat/leet_code/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/pulibharat/leet_code/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pulibharat/leet_code/tree/master/1248-count-number-of-nice-subarrays) |
@@ -259,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/pulibharat/leet_code/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/pulibharat/leet_code/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/pulibharat/leet_code/tree/master/0349-intersection-of-two-arrays) |
+| [0645-set-mismatch](https://github.com/pulibharat/leet_code/tree/master/0645-set-mismatch) |
 | [0912-sort-an-array](https://github.com/pulibharat/leet_code/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
