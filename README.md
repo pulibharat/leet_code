@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/pulibharat/leet_code/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/pulibharat/leet_code/tree/master/0191-number-of-1-bits) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/pulibharat/leet_code/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/pulibharat/leet_code/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/pulibharat/leet_code/tree/master/0912-sort-an-array) |
 ## Array
 |  |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0315-count-of-smaller-numbers-after-self](https://github.com/pulibharat/leet_code/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0349-intersection-of-two-arrays](https://github.com/pulibharat/leet_code/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/pulibharat/leet_code/tree/master/0485-max-consecutive-ones) |
+| [0493-reverse-pairs](https://github.com/pulibharat/leet_code/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/pulibharat/leet_code/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/pulibharat/leet_code/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/pulibharat/leet_code/tree/master/0560-subarray-sum-equals-k) |
@@ -182,24 +184,29 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/pulibharat/leet_code/tree/master/0268-missing-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/pulibharat/leet_code/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0349-intersection-of-two-arrays](https://github.com/pulibharat/leet_code/tree/master/0349-intersection-of-two-arrays) |
+| [0493-reverse-pairs](https://github.com/pulibharat/leet_code/tree/master/0493-reverse-pairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/pulibharat/leet_code/tree/master/1004-max-consecutive-ones-iii) |
 ## Binary Indexed Tree
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/pulibharat/leet_code/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/pulibharat/leet_code/tree/master/0493-reverse-pairs) |
 ## Segment Tree
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/pulibharat/leet_code/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/pulibharat/leet_code/tree/master/0493-reverse-pairs) |
 ## Merge Sort
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/pulibharat/leet_code/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/pulibharat/leet_code/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/pulibharat/leet_code/tree/master/0912-sort-an-array) |
 ## Ordered Set
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/pulibharat/leet_code/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/pulibharat/leet_code/tree/master/0493-reverse-pairs) |
 ## Brainteaser
 |  |
 | ------- |
@@ -297,4 +304,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/pulibharat/leet_code/tree/master/0128-longest-consecutive-sequence) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/pulibharat/leet_code/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
